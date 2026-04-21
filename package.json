@@ -1,0 +1,28 @@
+{
+  "name": "@worldpaperindex/openclaw-paper-reference",
+  "version": "0.1.0",
+  "description": "Paper reference toolkit for OpenClaw: weight conversion (GSM / US lb / oz per sq yd), paper size lookup (A/B/C series, US Letter/Legal/Tabloid, SRA, RA, ANSI, ARCH), and a grade summary for 25 common paper grades.",
+  "type": "module",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist", "openclaw.plugin.json", "README.md", "LICENSE"],
+  "keywords": ["openclaw", "openclaw-plugin", "paper", "gsm", "paper-sizes", "iso-216", "basis-weight", "reference", "worldpaperindex"],
+  "author": {"name": "Rafael Vieira", "url": "https://worldpaperindex.com"},
+  "homepage": "https://worldpaperindex.com",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.test.json"
+  },
+  "openclaw": {
+    "extensions": ["./dist/index.js"],
+    "compat": {"pluginApi": ">=2026.3.24-beta.2"}
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "vitest": "^1.6.0",
+    "@types/node": "^20.11.0"
+  },
+  "engines": {"node": ">=18"}
+}

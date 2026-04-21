@@ -1,0 +1,11 @@
+{
+  "id": "paper-reference",
+  "name": "Paper Reference Toolkit",
+  "description": "Three small deterministic tools: weight conversion, paper size lookup, and grade summary.",
+  "version": "0.1.0",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}
